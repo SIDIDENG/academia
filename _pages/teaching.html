@@ -7,6 +7,12 @@ author_profile: true
 
 {% include base_path %}
 
-{% for post in site.teaching reversed %}
-  {% include archive-single.html %}
+{% assign course_order = "EDD305,EDD411,EDD423" | split: "," %}
+
+{% for course in course_order %}
+  {% assign course_url = "/teaching/" | append: course %}
+  {% assign post = site.teaching | where: "permalink", course_url | first %}
+  {% if post %}
+    {% include archive-single.html %}
+  {% endif %}
 {% endfor %}
