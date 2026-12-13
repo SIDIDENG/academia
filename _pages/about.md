@@ -15,7 +15,7 @@ The State University of New York at Binghamton
 
 Areas of Expertise
 ======
-* Complex System Modeling
+* Complex System Modeling and Simulation
 * Applied Statistics and Data Analysis
 * Mechanics of Materials
 * Thermodynamics
