@@ -22,8 +22,8 @@ Areas of Expertise
 
 Fields of Research
 =====
-* Material Flow Analysis and Industrial Metabolism
-* Energy Systems Modeling and Analysis
+* Industrial Ecology
+* Energy Systems and Infrastructure
 * Energy-Efficient Manufacturing
 
 Education
