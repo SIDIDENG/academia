@@ -13,13 +13,18 @@ Thomas J. Watson College of Engineering and Applied Science
 
 The State University of New York at Binghamton
 
-Fields of Research
+Areas of Expertise
 ======
-* Simulation Modeling and Analysis
-* Network-Based Complex Systems
+* Complex System Modeling
 * Applied Statistics and Data Analysis
-* Physics-Informed Machine Learning
-* Industrial Ecology and Sustainable Engineering
+* Mechanics of Materials
+* Thermodynamics
+
+Fields of Research
+=====
+* Material Flow Analysis and Industrial Metabolism
+* Energy Systems Modeling and Analysis
+* Energy-Efficient Manufacturing
 
 Education
 ======
